@@ -11,7 +11,7 @@ import java.util.List;
 
 @WebServlet(name = "products", value = "/products")
 public class ProductServlet extends HttpServlet {
-    List<Product> products = new ArrayList<Product>();
+    public static List<Product> products = new ArrayList<Product>();
     public void init() throws ServletException {
         products.add(new Product(1,"Gạo lứt","Gạo lứt giúp giảm mỡ máu",
                 20000,"https://login.medlatec.vn//ImagePath/images/20211127/20211127_gao-lut-co-tot-khong-2.png"));
