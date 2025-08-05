@@ -11,8 +11,8 @@
     <title>Product Add</title>
     <style>
         form{
-            width: 80%;
-            height: 70%;
+            width: 50%;
+            height: 50%;
             box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
         }
         input{
@@ -27,6 +27,10 @@
             background-color: blue;
             color: white;
             text-decoration: none;
+        }
+        button{
+            background-color: white;
+            color: white;
         }
     </style>
 </head>

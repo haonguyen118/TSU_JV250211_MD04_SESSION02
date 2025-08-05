@@ -16,7 +16,7 @@ public class ProductServlet extends HttpServlet {
         products.add(new Product(1,"Gạo lứt","Gạo lứt giúp giảm mỡ máu",
                 20000,"https://login.medlatec.vn//ImagePath/images/20211127/20211127_gao-lut-co-tot-khong-2.png"));
         products.add(new Product(2,"Lạc Rang","Lạc rang là món rất phù hợp với các bữa hàn huyên",5000,"https://danviet.ex-cdn.com/files/f1/296231569849192448/2022/8/5/lac-rang-muoi-1659687349531461745645.jpeg"));
-        products.add(new Product(3,"Muối vừng","Muối vừng là món ăn dân dã truyền lại từ những năm 1945",50000,"https://cf.shopee.vn/file/85a100e6c30d8fa0535802b12f179cb1"));
+        products.add(new Product(4,"Muối vừng","Muối vừng là món ăn dân dã truyền lại từ những năm 1945",50000,"https://cf.shopee.vn/file/85a100e6c30d8fa0535802b12f179cb1"));
     }
 
 

@@ -27,15 +27,12 @@
             border: 1px solid black;
             text-align: center;
         }
-        button{
-            background-color: blue;
-            color: white;
-        }
+
     </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-<a href="productadd.jsp">Thêm mới sản phẩm</a>
+<a  href="productadd.jsp">Thêm mới sản phẩm</a>
 <h1>Danh sách sản phẩm</h1>
 <table>
     <thead>
@@ -46,14 +43,15 @@
     <th>HÌNH ẢNH</th>
     <th>TRẠNG THÁI</th>
     </thead>
-    <c:forEach var="product" items="${products}" varStatus="status">
+    <c:forEach var="p" items="${products}" varStatus="status" >
         <tr>
-            <td>${status.index+1}</td>
-            <td>${product.name}</td>
-            <td>${product.description}</td>
-            <td>${product.price}</td>
-            <td><img width="150" height="150" src="${product.image}"></td>
-            <td><i class="fa-solid fa-trash-can"></i></td>
+            <td>${p.id}</td>
+            <td>${p.name}</td>
+            <td>${p.description}</td>
+            <td>${p.price}</td>
+            <td><img width=150 height=150 src="${p.image}"></td>
+            <td>
+                <a href="product-delete?id=${p.id}"> <i class="fa-solid fa-trash-can" ></i></a></td>
 
         </tr>
     </c:forEach>
